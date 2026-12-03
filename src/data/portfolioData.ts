@@ -7,8 +7,8 @@
 
 /* ───────────── 1. BASIC INFO ───────────── */
 export const SITE = {
-  name: 'Peddi Reddy Konda', // shown in navbar, footer, hero, about
-  pageTitle: 'Peddi Reddy Konda – Full-Stack Web Developer & AI/ML Engineer', // browser tab title
+  name: 'Pedda venkata siva nagi Reddy Konda', // shown in navbar, footer, hero, about
+  pageTitle: 'Pedda venkata siva nagi Reddy Konda – Full-Stack Web Developer & AI/ML Engineer', // browser tab title
   role: 'Full-Stack Web Developer & AI/ML Engineer', // footer subtitle
   email: 'peddireddykonda17@gmail.com',
   // digits only, with country code, no + or spaces (e.g. 919876543210)
@@ -20,7 +20,7 @@ export const SITE = {
 /* ───────────── 2. HERO (top of page) ───────────── */
 export const HERO = {
   eyebrow: 'FULL-STACK DEVELOPMENT • AI & MACHINE LEARNING',
-  headline: 'PEDDI REDDY KONDA', // big text, use CAPS
+  headline: 'PEDDA VENKATA SIVA NAGI REDDY KONDA', // big text, use CAPS
   roles: ['FULL-STACK WEB DEVELOPER', 'AI/ML ENGINEER'] as [string, string],
   tagline:
     'I build scalable full-stack web applications and intelligent RAG-powered AI systems that solve real-world problems.',
@@ -33,7 +33,7 @@ export const HERO = {
 
 /* ───────────── 3. LOADING SCREEN ───────────── */
 export const LOADER = {
-  statement: "Initializing Peddi Reddy Konda's workspace — engineering AI & Full-Stack solutions...",
+  statement: "Initializing Pedda venkata siva nagi Reddy Konda's workspace — engineering AI & Full-Stack solutions...",
   accentWords: ['AI', 'Full-Stack'], // words highlighted in blue
 };
 
@@ -41,7 +41,7 @@ export const LOADER = {
 export const ABOUT = {
   eyebrow: 'Full-Stack · AI/ML · Cybersecurity AI',
   portrait: '/media/profile.webp', // 4:5 portrait photo
-  portraitAlt: 'Portrait of Peddi Venkata Siva Nagi Reddy Konda',
+  portraitAlt: 'Portrait of Pedda Venkata Siva Nagi Reddy Konda',
   portraitCaption: 'Full-Stack Web Developer & AI/ML Engineer', // small blue text under the name on the photo
   paragraphs: [
     'I am a 2nd-year B.Tech CSE (AI & ML) student at Pydah College of Engineering in Kakinada, building scalable full-stack web applications and intelligent AI systems.',
